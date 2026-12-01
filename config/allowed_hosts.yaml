@@ -1,0 +1,52 @@
+# Host allowlist for agent navigation.
+# Hostname must match an entry exactly or be a subdomain of an entry (e.g. en.wikipedia.org → wikipedia.org).
+
+hosts:
+  # Knowledge
+  - wikipedia.org
+  - wikimedia.org
+  - britannica.com
+  - www.britannica.com
+
+  # News
+  - bbc.com
+  - bbc.co.uk
+  - www.bbc.com
+  - reuters.com
+  - www.reuters.com
+
+  # General marketplace
+  - amazon.com
+  - www.amazon.com
+  - ebay.com
+  - www.ebay.com
+
+  # Electronics
+  - bestbuy.com
+  - www.bestbuy.com
+  - newegg.com
+  - www.newegg.com
+
+  # Fashion
+  - nike.com
+  - www.nike.com
+  - asos.com
+  - www.asos.com
+
+  # Travel (Extended)
+  - google.com
+  - www.google.com
+  - booking.com
+  - www.booking.com
+
+  # Entertainment (Extended)
+  - imdb.com
+  - www.imdb.com
+  - rottentomatoes.com
+  - www.rottentomatoes.com
+
+  # Expert reviews (Extended)
+  - nytimes.com
+  - www.nytimes.com
+  - rtings.com
+  - www.rtings.com

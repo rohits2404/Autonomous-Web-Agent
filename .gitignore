@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.dist/
+.python-version
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Next.js
+apps/web/.next/
+apps/web/out/
+apps/web/next-env.d.ts
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Playwright (later chapters)
+playwright-report/
+test-results/
+
+# SQLite (later chapters)
+*.db
+
+# Agent snapshot artifacts (Chapter 3+)
+services/agent/data/
+
+# Logs
+*.log

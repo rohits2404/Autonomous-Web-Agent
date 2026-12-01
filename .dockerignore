@@ -1,0 +1,36 @@
+# Git & IDE
+.git
+.gitignore
+.cursor
+**/.DS_Store
+
+# Dependencies (installed inside images)
+**/node_modules
+**/.venv
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/.ruff_cache
+
+# Local env & secrets (inject at runtime)
+.env
+.env.*
+!.env.docker.example
+
+# Build outputs
+apps/web/.next
+apps/web/out
+**/.turbo
+
+# Agent runtime data (use Docker volumes)
+services/agent/data
+**/*.db
+
+# Docs (not needed in images; README kept for pip metadata)
+docs
+agent-transcripts
+
+# Misc
+terminals
+**/*.png
+**/*.jpg
